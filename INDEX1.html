@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S. Adithya Kiran | Data Analyst Portfolio</title>
+<style>
+:root {
+  --red: #e63946;
+  --dark: #100e10;
+  --card: #1c191c;
+  --white: #f8f5f5;
+  --muted: #aaa2a5;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  background:var(--dark);
+  color:var(--white);
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+}
+nav {
+  position:sticky; top:0; z-index:10;
+  background:#100e10ee;
+  backdrop-filter:blur(10px);
+  padding:18px 8%;
+  display:flex; justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #30282b;
+}
+.logo { font-size:25px; font-weight:bold; color:var(--red); }
+nav a {
+  text-decoration:none; color:white;
+  margin-left:20px; font-size:14px;
+}
+nav a:hover { color:var(--red); }
+section { padding:85px 10%; scroll-margin-top:65px; }
+.hero {
+  min-height:88vh;
+  display:flex; flex-direction:column;
+  justify-content:center; align-items:flex-start;
+  background:radial-gradient(ellipse at 85% 40%,#4a151d 0%,transparent 45%);
+}
+.tag { color:var(--red); letter-spacing:3px; font-size:13px; }
+h1 { font-size:clamp(42px,7vw,75px); line-height:1.15; margin:18px 0; }
+h1 span,h2 span { color:var(--red); }
+.hero p { max-width:650px; color:var(--muted); font-size:18px; }
+.btn {
+  display:inline-block; margin-top:28px;
+  padding:12px 25px; background:var(--red);
+  color:white; border-radius:5px;
+  text-decoration:none; font-weight:bold;
+}
+.btn:hover { background:#bd2634; }
+h2 { font-size:36px; margin-bottom:25px; }
+.about-text { color:var(--muted); max-width:850px; }
+.skills,.projects,.education {
+  display:grid; gap:20px;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+}
+.card {
+  background:var(--card);
+  border:1px solid #332a2e;
+  padding:25px; border-radius:10px;
+  transition:.3s;
+}
+.card:hover {
+  transform:translateY(-5px);
+  border-color:var(--red);
+}
+.card h3 { color:var(--red); margin-bottom:10px; }
+.card p { color:var(--muted); font-size:14px; }
+.skill { font-size:17px; font-weight:bold; }
+.skill small { color:var(--muted); display:block; font-weight:normal; }
+.project-link {
+  color:var(--red); display:inline-block;
+  margin-top:15px; text-decoration:none;
+}
+.contact {
+  text-align:center;
+  background:linear-gradient(135deg,#291116,#100e10);
+}
+.contact p { color:var(--muted); }
+footer {
+  padding:25px; text-align:center;
+  color:var(--muted); border-top:1px solid #30282b;
+}
+@media(max-width:650px) {
+  nav { padding:15px 5%; }
+  nav a { margin-left:9px; font-size:12px; }
+  section { padding:65px 7%; }
+  h2 { font-size:29px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">AK.</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="tag">WELCOME TO MY PORTFOLIO</div>
+  <h1>Hi, I'm<br><span>S. ADITHYA KIRAN</span></h1>
+  <h2 style="font-size:27px">Aspiring Data Analyst</h2>
+  <p>
+    B.Com (ISM) Graduate passionate about data analytics,
+    Python, Pandas and transforming data into meaningful
+    business insights.
+  </p>
+  <a class="btn" href="#projects">Explore My Work →</a>
+</section>
+
+<section id="about">
+  <div class="tag">GET TO KNOW ME</div>
+  <h2>About <span>Me</span></h2>
+  <p class="about-text">
+    I am S. Adithya Kiran, a B.Com (Information Systems
+    Management) graduate with a strong interest in Data
+    Analytics. I enjoy exploring datasets, identifying
+    patterns and presenting information in a meaningful way.
+    <br><br>
+    I have knowledge of Python, Pandas and data handling
+    techniques. I am continuously developing my analytical
+    and technical skills through practical projects and
+    hands-on learning.
+    <br><br>
+    My goal is to build a career as a Data Analyst and
+    help businesses make data-driven decisions.
+  </p>
+</section>
+
+<section id="skills">
+  <div class="tag">WHAT I CAN DO</div>
+  <h2>Technical <span>Skills</span></h2>
+  <div class="skills">
+    <div class="card skill">Python
+      <small>Programming and data analysis</small>
+    </div>
+    <div class="card skill">Pandas
+      <small>Data cleaning and manipulation</small>
+    </div>
+    <div class="card skill">Microsoft Excel
+      <small>Spreadsheets and data handling</small>
+    </div>
+    <div class="card skill">Power BI
+      <small>Data visualization and dashboards</small>
+    </div>
+    <div class="card skill">SQL
+      <small>Queries, joins and data retrieval</small>
+    </div>
+    <div class="card skill">Data Analytics
+      <small>Exploration and interpretation</small>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="tag">MY PRACTICAL WORK</div>
+  <h2>My <span>Projects</span></h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>Power BI Dashboard Practice</h3>
+      <p>
+        Power BI practice files and dashboard exercises
+        demonstrating data visualization and reporting.
+      </p>
+      <a class="project-link"
+         href="https://github.com/adithya-2610/sample2"
+         target="_blank">View on GitHub →</a>
+    </div>
+
+    <div class="card">
+      <h3>India Dataset Analysis</h3>
+      <p>
+        A CSV dataset project for practicing data
+        exploration, analysis and working with structured data.
+      </p>
+      <a class="project-link"
+         href="https://github.com/adithya-2610/sample2"
+         target="_blank">View Dataset →</a>
+    </div>
+
+    <div class="card">
+      <h3>SQL Practice</h3>
+      <p>
+        SQL learning exercises covering joins,
+        table operations and database concepts.
+      </p>
+      <a class="project-link"
+         href="https://github.com/adithya-2610/sample2"
+         target="_blank">View Repository →</a>
+    </div>
+
+    <div class="card">
+      <h3>Excel Data Practice</h3>
+      <p>
+        Spreadsheet exercises and working with
+        structured data using Microsoft Excel.
+      </p>
+      <a class="project-link"
+         href="https://github.com/adithya-2610/sample2"
+         target="_blank">View Repository →</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="education">
+  <div class="tag">MY QUALIFICATION</div>
+  <h2>My <span>Education</span></h2>
+  <div class="education">
+    <div class="card">
+      <h3>B.Com (ISM)</h3>
+      <p>Bachelor of Commerce – Information Systems Management</p>
+      <p>Graduated</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">LET'S CONNECT</div>
+  <h2>Contact <span>Me</span></h2>
+  <p>I'm looking forward to opportunities in Data Analytics.</p>
+  <a class="btn"
+     href="https://github.com/adithya-2610"
+     target="_blank">Visit My GitHub</a>
+  <p style="margin-top:20px">
+    GitHub: github.com/adithya-2610
+  </p>
+</section>
+
+<footer>
+  © 2026 S. Adithya Kiran | Data Analyst Portfolio
+  <br>Designed with ❤️ in Red
+</footer>
+
+</body>
+</html>
